@@ -1,0 +1,9 @@
+# Intro to Neural Networks with PyTorch
+
+Based off of a StatQuest tutorial by Josh Starmer.
+
+This tutorial teaches the basics of coding neural networks using PyTorch, one of the most popular frameworks for deep learning. The original tutorial walks through building a simple neural network from scratch, making predictions, visualizing outputs, and optimizing parameters using backpropagation.
+
+The notebook walks through creating tensors and performing basic operations with PyTorch, as well as building a simple neural network from scratch.
+
+![image.png](attachment:image.png)
